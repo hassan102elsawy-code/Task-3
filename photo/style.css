@@ -1,0 +1,36 @@
+table {
+    width: 80%;
+    margin-left: 100px;
+    margin-right: 100px;
+    background-color: blue;
+     
+   font-family: "Caprasimo", serif;
+   font-weight: 400;
+   font-style: normal;
+
+}
+
+thead {
+    color:rgb(247, 62, 62);
+}
+
+tbody {
+    color: rgb(163, 226, 226);
+}
+
+#img-html {
+    border: 1px solid white;
+    width: 100px;
+    background-color: white;
+}
+
+#img-css {
+    border: 1px solid white;
+    width: 100px;
+    background-color: white;
+
+}
+
+#img {
+    width: 100px;
+}
